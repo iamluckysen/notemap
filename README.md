@@ -1,6 +1,6 @@
 # NoteMap — AI Visual Study Boards & Interactive Note Workspace
 
-**Live Application:** [https://notemap-mauve.vercel.app](https://notemap-mauve.vercel.app)  
+**Live Application:** [https://notemap-mauve.vercel.app](https://notemap-mauve.vercel.app)  (Currently the backend is not live)
 **Repository:** [https://github.com/iamluckysen/notemap](https://github.com/iamluckysen/notemap)  
 **Built for:** Toggle Wars — The Flagsmith Experimentation Hackathon (WeMakeDevs)
 
